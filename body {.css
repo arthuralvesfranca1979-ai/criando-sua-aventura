@@ -1,0 +1,71 @@
+body {
+    font-family: 'Consolas', monospace; /* Fonte com tema sci-fi */
+    background-color: #121212; /* Fundo escuro do espaço */
+    color: #00ffaa; /* Texto verde neon */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+#game-container {
+    background-color: #1e1e1e;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px #00ffaa33; /* Brilho neon */
+    max-width: 600px;
+    width: 90%;
+    text-align: center;
+    border: 1px solid #00ffaa;
+}
+
+h1 {
+    color: #ffcc00; /* Dourado para destaque */
+    margin-bottom: 25px;
+    text-transform: uppercase;
+}
+
+#story-text {
+    margin: 20px 0 30px 0;
+    line-height: 1.7;
+    font-size: 1.1em;
+    min-height: 120px; 
+    border-left: 3px solid #ffcc00;
+    padding-left: 15px;
+    text-align: left;
+}
+
+#choices-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+button {
+    background-color: #0077b6; /* Azul cibernético */
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+button:hover {
+    background-color: #0099e6;
+    transform: translateY(-2px);
+}
+
+#restart-button {
+    background-color: #cc3333; /* Vermelho Alerta */
+    display: block;
+    width: 100%;
+    margin-top: 30px;
+}
+
+#restart-button:hover {
+    background-color: #b30000;
+}
